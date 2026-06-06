@@ -1,0 +1,22 @@
+# Security / Secrets
+.env
+
+# Credentials Folder
+ID & Password/
+
+# IDE / Editor Files
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# OS Files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+
+# Log Files
+*.log
